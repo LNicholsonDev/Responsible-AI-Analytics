@@ -59,7 +59,7 @@ The proposed framework is conceptual and has not been experimentally implemented
 
 ## Deliverables
 
-- [Full Technical Report (PDF)](./AI_Assisted_Screening_Mitigation.pdf))
+- [Full Technical Report (PDF)](./AI_Hiring_Bias_Mitigation_Report.pdf)
 
 ## Reference
 
