@@ -59,7 +59,7 @@ The proposed framework is conceptual and has not been experimentally implemented
 
 ## Deliverables
 
-- [Technical Research Report and Algorithmic Pseudocode (PDF)](AI_Assisted_Screening_Mitigation.pdf)
+- [Technical Research Report and Algorithmic Pseudocode (PDF)]([AI_Assisted_Screening_Mitigation.pdf](https://github.com/LNicholsonDev/Responsible-AI-Analytics/blob/main/AI_Hiring_Bias_Mitigation_Proposal/AI_Hiring_Bias_Mitigation_Report.pdf))
 
 ## Reference
 
