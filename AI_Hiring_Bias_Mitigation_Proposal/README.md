@@ -1,6 +1,7 @@
 # AI-Assisted Hiring: Algorithmic Bias Assessment & Mitigation
 
-[View Full Technical Report (PDF)](AI_Assisted_Screening_Mitigation.pdf)
+[View Full Technical Report (PDF)](./AI_Hiring_Bias_Mitigation_Report.pdf)
+
 
 ## Overview
 
