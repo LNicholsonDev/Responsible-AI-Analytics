@@ -2,8 +2,8 @@
 
 **Python | NLP Dataset Evaluation | Statistical Analysis | Data Quality | Responsible AI**
 
-[View Jupyter Notebook](./toxicity_analysis.ipynb)  
-[Read Technical Report (PDF)](./Statistical_Analysis_LLM_Toxicity.pdf)  
+[View Jupyter Notebook](./LLM_Toxicity_Analysis.ipynb)  
+[Read Technical Report (PDF)](./LLM_Toxicity_Analysis_Report.pdf)  
 
 ## Project Overview
 
@@ -136,6 +136,6 @@ Python · Pandas · NumPy · Matplotlib · Jupyter · Data Cleaning & Validation
 
 ## Deliverables
 
-- [Jupyter Notebook](./toxicity_analysis.ipynb)
-- [Full Technical Report (PDF)](./Statistical_Analysis_LLM_Toxicity.pdf)
+- [Jupyter Notebook](./LLM_Toxicity_Analysis.ipynb)
+- [Full Technical Report (PDF)](./LLM_Toxicity_Analysis_Report.pdf)
 - [Visualization Gallery](./Graphs/)
