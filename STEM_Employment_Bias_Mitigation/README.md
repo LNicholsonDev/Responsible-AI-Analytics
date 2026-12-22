@@ -93,7 +93,7 @@ Implemented a preprocessing reweighting technique based on IBM's AI Fairness 360
 
 ## Deliverables
 
-- [Jupyter Notebook](./employment_bias_analysis.ipynb)
+- [Jupyter Notebook](./Bias_Mitigation_Employment_Outcomes.ipynb)
 - [Full Technical Report (PDF)](./Bias_Mitigation_Employment_Outcomes_Report.pdf)
 
 ## References
