@@ -46,7 +46,7 @@ Evaluated All Patient Refined (APR) severity of illness and length of stay acros
 
 | APR Severity of Illness | Length of Stay |
 |---|---|
-| ![APR Severity by Age](./visuals/apr_age.png) | ![Length of Stay by Age](./visuals/los_age.png) |
+| ![APR Severity by Age](./Visuals/apr_age.png) | ![Length of Stay by Age](./Visuals/los_age.png) |
 
 Older age groups demonstrated higher proportions of major and extreme illness severity. Length-of-stay distributions also varied across age groups.
 
@@ -54,13 +54,13 @@ Older age groups demonstrated higher proportions of major and extreme illness se
 
 | APR Severity of Illness | Length of Stay |
 |---|---|
-| ![APR Severity by Gender](./visuals/apr_gender.png) | ![Length of Stay by Gender](./visuals/los_gender.png) |
+| ![APR Severity by Gender](./Visuals/apr_gender.png) | ![Length of Stay by Gender](./Visuals/los_gender.png) |
 
 ### Race-Based Clinical Outcomes
 
 | APR Severity of Illness | Length of Stay |
 |---|---|
-| ![APR Severity by Race](./visuals/apr_race.png) | ![Length of Stay by Race](./visuals/los_race.png) |
+| ![APR Severity by Race](./Visuals/apr_race.png) | ![Length of Stay by Race](./Visuals/los_race.png) |
 
 These frequency-based visualizations provide descriptive comparisons. Differences in subgroup population sizes must be considered before interpreting differences in clinical outcomes.
 
@@ -82,7 +82,7 @@ Raw discharge counts were normalized into within-gender percentages to enable co
 
 | Full Percentage Scale (0–100%) | Narrower Percentage Scale (0–45%) |
 |---|---|
-| ![Full Scale Visualization](./visuals/fairness_hypothesis_graph.png) | ![Narrower Scale Visualization](./visuals/biased_hypothesis_graph.png) |
+| ![Full Scale Visualization](./Visuals/fairness_hypothesis_graph.png) | ![Narrower Scale Visualization](./Visuals/biased_hypothesis_graph.png) |
 
 Both visualizations present identical underlying data. The narrower y-axis range emphasizes differences between demographic groups, while the full percentage scale reduces their apparent visual magnitude.
 
