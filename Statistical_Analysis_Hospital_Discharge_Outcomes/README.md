@@ -101,7 +101,7 @@ A 50% random sample was generated using a fixed random seed of 42 to evaluate wh
 
 | Original Dataset | 50% Random Sample |
 |---|---|
-| ![Original Dataset LOS](./visuals/los_gender.png) | ![Reduced Dataset LOS](./visuals/los_gender_reduced_dataset_50pct.png) |
+| ![Original Dataset LOS](./Visuals/los_gender.png) | ![Reduced Dataset LOS](./Visuals/los_gender_reduced_dataset_50pct.png) |
 
 The reduced dataset retained nearly identical gender proportions and similar length-of-stay distribution patterns. This demonstrates preservation of representation for the selected demographic variable in this particular sample.
 
