@@ -149,4 +149,4 @@ Python · Pandas · NumPy · Matplotlib · Jupyter · Healthcare Analytics · La
 
 - [Jupyter Notebook](./Hospital_Discharge_Outcomes_Analysis.ipynb)
 - [Full Technical Report (PDF)](./Hospital_Discharge_Outcomes_Analysis_Report.pdf)
-- [Visualization Gallery](./visuals/)
+- [Visualization Gallery](./Visuals/)
