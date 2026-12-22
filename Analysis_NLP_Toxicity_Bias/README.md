@@ -2,7 +2,8 @@
 
 **Python | NLP Dataset Evaluation | Statistical Analysis | Data Quality | Responsible AI**
 
-[View Jupyter Notebook](./toxicity_analysis.ipynb) | [Read Technical Report (PDF)](./Statistical_Analysis_LLM_Toxicity.pdf)
+[View Jupyter Notebook](./toxicity_analysis.ipynb)  
+[Read Technical Report (PDF)](./Statistical_Analysis_LLM_Toxicity.pdf)  
 
 ## Project Overview
 
@@ -138,7 +139,3 @@ Python · Pandas · NumPy · Matplotlib · Jupyter · Data Cleaning & Validation
 - [Jupyter Notebook](./toxicity_analysis.ipynb)
 - [Full Technical Report (PDF)](./Statistical_Analysis_LLM_Toxicity.pdf)
 - [Visualization Gallery](./Graphs/)
-
----
-
-Individual graduate project | AI, Ethics, and Society | Georgia Institute of Technology
