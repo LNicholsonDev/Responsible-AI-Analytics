@@ -2,7 +2,7 @@
 
 **Python | Machine Learning | Statistical Analysis | Responsible AI**
 
-[View Jupyter Notebook](./employment_bias_analysis.ipynb)  
+[View Jupyter Notebook](./Bias_Mitigation_Employment_Outcomes.ipynb)  
 [Read Technical Report (PDF)](./Bias_Mitigation_Employment_Outcomes_Report.pdf)  
 
 ## Project Overview
