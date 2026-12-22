@@ -1,6 +1,6 @@
 # Machine Learning Bias Mitigation: STEM Employment & Earnings Analysis
 
-[View Jupyter Notebook](./employment_bias_analysis.ipynb) 
+[View Jupyter Notebook](./employment_bias_analysis.ipynb)   
 [Read Technical Report (PDF)](./Bias_Mitigation_Employment_Outcomes_Report.pdf)
 
 ## Project Overview
