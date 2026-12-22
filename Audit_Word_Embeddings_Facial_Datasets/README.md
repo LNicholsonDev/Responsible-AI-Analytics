@@ -2,7 +2,8 @@
 
 **Python | Natural Language Processing | Word2vec | Computer Vision Data Auditing | Responsible AI**
 
-[View Jupyter Notebook](./Word_Embedding_Facial_Dataset_Audit.ipynb) | [Read Technical Report (PDF)](./Word_Embedding_Facial_Dataset_Audit_Report.pdf)
+[View Jupyter Notebook](./Word_Embedding_Facial_Dataset_Audit.ipynb)  
+[Read Technical Report (PDF)](./Word_Embedding_Facial_Dataset_Audit_Report.pdf)  
 
 ## Project Overview
 
@@ -158,7 +159,3 @@ Python · Gensim · Word2vec · Pandas · NumPy · Jupyter · NLP · Cosine Simi
 - Gladkova, Drozd, & Matsuoka (2016). *Analogy-Based Detection of Morphological and Semantic Relations with Word Embeddings: What Works and What Doesn't.* [BATS benchmark](https://vecto.space/projects/BATS/)
 - Zhang, Song, & Qi (2017). *Age Progression/Regression by Conditional Adversarial Autoencoder.* [UTKFace dataset](https://susanqq.github.io/UTKFace/)
 - Řehůřek & Sojka (2010). *Software Framework for Topic Modelling with Large Corpora.*
-
----
-
-Individual graduate project | AI, Ethics, and Society | Georgia Institute of Technology
