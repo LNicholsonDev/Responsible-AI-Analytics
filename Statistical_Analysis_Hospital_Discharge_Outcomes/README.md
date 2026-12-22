@@ -2,7 +2,7 @@
 
 **Python | Healthcare Analytics | Statistical Analysis | Data Quality | Responsible Data Science**
 
-[View Jupyter Notebook](./Hospital_Discharge_Outcomes_Analysis.ipynb)  
+[View Jupyter Notebook](./Hospital_Discharge_Outcomes_Analysis.ipynb)   
 [Read Technical Report (PDF)](./Hospital_Discharge_Outcomes_Analysis_Report.pdf)  
 
 ## Project Overview
@@ -46,7 +46,7 @@ Evaluated All Patient Refined (APR) severity of illness and length of stay acros
 
 | APR Severity of Illness | Length of Stay |
 |---|---|
-| ![APR Severity by Age](./visuals/apr_age.webp) | ![Length of Stay by Age](./visuals/los_age.webp) |
+| ![APR Severity by Age](./visuals/apr_age.png) | ![Length of Stay by Age](./visuals/los_age.png) |
 
 Older age groups demonstrated higher proportions of major and extreme illness severity. Length-of-stay distributions also varied across age groups.
 
@@ -54,13 +54,13 @@ Older age groups demonstrated higher proportions of major and extreme illness se
 
 | APR Severity of Illness | Length of Stay |
 |---|---|
-| ![APR Severity by Gender](./visuals/apr_gender.webp) | ![Length of Stay by Gender](./visuals/los_gender.webp) |
+| ![APR Severity by Gender](./visuals/apr_gender.png) | ![Length of Stay by Gender](./visuals/los_gender.png) |
 
 ### Race-Based Clinical Outcomes
 
 | APR Severity of Illness | Length of Stay |
 |---|---|
-| ![APR Severity by Race](./visuals/apr_race.webp) | ![Length of Stay by Race](./visuals/los_race.webp) |
+| ![APR Severity by Race](./visuals/apr_race.png) | ![Length of Stay by Race](./visuals/los_race.png) |
 
 These frequency-based visualizations provide descriptive comparisons. Differences in subgroup population sizes must be considered before interpreting differences in clinical outcomes.
 
@@ -82,7 +82,7 @@ Raw discharge counts were normalized into within-gender percentages to enable co
 
 | Full Percentage Scale (0–100%) | Narrower Percentage Scale (0–45%) |
 |---|---|
-| ![Full Scale Visualization](./visuals/fairness_hypothesis_graph.webp) | ![Narrower Scale Visualization](./visuals/biased_hypothesis_graph.webp) |
+| ![Full Scale Visualization](./visuals/fairness_hypothesis_graph.png) | ![Narrower Scale Visualization](./visuals/biased_hypothesis_graph.png) |
 
 Both visualizations present identical underlying data. The narrower y-axis range emphasizes differences between demographic groups, while the full percentage scale reduces their apparent visual magnitude.
 
@@ -101,7 +101,7 @@ A 50% random sample was generated using a fixed random seed of 42 to evaluate wh
 
 | Original Dataset | 50% Random Sample |
 |---|---|
-| ![Original Dataset LOS](./visuals/los_gender.webp) | ![Reduced Dataset LOS](./visuals/los_gender_reduced_dataset_50pct.webp) |
+| ![Original Dataset LOS](./visuals/los_gender.png) | ![Reduced Dataset LOS](./visuals/los_gender_reduced_dataset_50pct.png) |
 
 The reduced dataset retained nearly identical gender proportions and similar length-of-stay distribution patterns. This demonstrates preservation of representation for the selected demographic variable in this particular sample.
 
