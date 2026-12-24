@@ -2,9 +2,10 @@
 
 **Python | JavaScript | Recommendation Systems | Data Profiling | Behavioral Analytics | Responsible AI**
 
-[Read Technical Report (PDF)](./YouTube_Data_Profiling_Analysis_Report.pdf)    
-[Data Collection Script](./YouTube_Video_Title_Scraper.js)  
-[Data Processing Script](./combine_recommendations.py)    
+[Read Technical Report (PDF)](./YouTube_Data_Profiling_Analysis_Report.pdf)  
+[Video Data Collection Script](./YouTube_Video_Title_Scraper.js)  
+[Data Integration & Deduplication Script](./youtube_analysis.py)  
+[Dataset Annotation Preparation Script](./prepare_dataset.py)
 
 ## Project Overview
 
@@ -33,31 +34,33 @@ The project evaluates recommendation relevance, variation across content categor
 
 ### Recommendation Relevance by Content Category
 
-![Within-category distribution of high, medium and low recommendation relevance](./youtube_recommendation_relevance.webp)
+![Within-category distribution of high, medium and low recommendation relevance](./youtube_recommendation_relevance.png)
 
 The visualization uses within-category percentages rather than raw counts to compare categories of different sizes. Sample sizes are shown alongside each bar to support interpretation.
+
+*Percentages are rounded to the nearest whole number and may not sum to 100%.*
 
 ## Data Collection & Processing
 
 | Stage | Method |
 |---|---|
-| Data acquisition | Browser-based JavaScript extraction of rendered video links, titles, channel names and video IDs |
+| Data acquisition | Browser-based JavaScript extraction of rendered video links, titles, channel names, and video IDs |
 | Batch export | Local CSV files with collection-order ranks |
 | Data integration | Consolidation of multiple CSV batches using Pandas |
-| Data validation | Required-column checks and unique video ID counts |
-| Deduplication | Retention of the first observed record for each video ID |
-| Dataset construction | Selection of the first 400 unique recommendations in processing order |
+| Data validation | Combined dataset schema checks and unique video ID counts |
+| Deduplication | Retention of the first occurrence of each video ID in batch processing order |
+| Dataset construction | Selection of up to 400 unique recommendations following deduplication |
 | Data annotation | Preparation of fields for manual classification |
 | Evaluation | Category-level frequency tables and normalized relevance shares |
 | Visualization | Sankey diagram and 100% stacked bar chart |
 
-Data collection was conducted during a single session while signed into an account, with watch history enabled and search history and personalized advertising disabled. Videos were not clicked during collection. These settings describe the study context; the study does not isolate their causal effects.
+Data collection was conducted during a single collection period while signed into an account, with watch history enabled and search history and personalized advertising disabled. Videos were not clicked during collection. These settings describe the study context; the study does not isolate their causal effects.
 
 ## Evaluation Methodology
 
 Each recommendation was manually assigned one content category and one relevance level:
 
-| Relevance level | Definition |
+| Relevance Level | Definition |
 |---|---|
 | High | Strong match to the user's self-reported interests |
 | Medium | Partial or occasional match |
@@ -65,8 +68,8 @@ Each recommendation was manually assigned one content category and one relevance
 
 For each content category, I calculated:
 
-- **High-relevance share:** number of high-relevance recommendations divided by the total number of recommendations in the category.
-- **Low-relevance share:** number of low-relevance recommendations divided by the total number of recommendations in the category.
+- **High-relevance share:** Number of high-relevance recommendations divided by the total number of recommendations in the category.
+- **Low-relevance share:** Number of low-relevance recommendations divided by the total number of recommendations in the category.
 
 These measures characterize perceived recommendation quality. They are not predictive model accuracy, click-through rates, or measures of algorithmic fairness.
 
@@ -74,13 +77,15 @@ These measures characterize perceived recommendation quality. They are not predi
 
 Recommendations were also classified using a study-specific rubric for topics potentially associated with sensitive or regulated domains. Of the 400 analyzed records, 43 received such a designation and 357 did not.
 
-This topic-level review highlights questions relevant to recommender-system transparency, data minimization, user autonomy, and the responsible use of behavioral information. A recommendation about a sensitive topic does not establish that the platform inferred a protected characteristic, targeted the user on that basis, or violated a legal requirement.
+This topic-level review highlights questions relevant to recommender-system transparency, data minimization, user autonomy, and the responsible use of behavioral information.
+
+A recommendation about a sensitive topic does not establish that the platform inferred a protected characteristic, targeted the user on that basis, or violated a legal requirement.
 
 ### Data Privacy
 
-The original account-derived recommendation records are intentionally excluded from this repository. Individual video titles, channel names, video URLs, recommendation histories, and manually coded item-level records are not published.
+The original account-derived recommendation dataset, raw CSV exports, and manually annotated item-level records are intentionally excluded from this repository.
 
-The public project documents the collection and preprocessing methods and reports aggregate findings rather than distributing the underlying personal dataset.
+The public project documents the collection and preprocessing methodology and presents aggregate analytical findings without distributing the underlying personal dataset.
 
 ## Reproducibility
 
@@ -96,21 +101,26 @@ The expected input CSV fields are:
 | `channel` | Channel name |
 | `url` | Video URL |
 
-To run the preprocessing workflow with your own authorized or synthetic data:
+To reproduce the preprocessing workflow using authorized or synthetic data:
 
 1. Install Python and Pandas: `python -m pip install pandas`.
 2. Create a local `data/` directory and place CSV batches in it using the naming pattern `youtube_batch_*.csv`.
-3. Run `python combine_recommendations.py` from the project directory to consolidate and deduplicate the batches.
+3. Run `python youtube_analysis.py` from the project directory to consolidate batches, remove duplicate video IDs, and retain up to 400 unique recommendations.
 4. Run `python prepare_dataset.py` to create the manual annotation template.
-5. Populate the `category`, `relevance`, and `reg_domain` fields as appropriate. Use the report's methodology to calculate category-level counts and relevance shares.
+5. Populate the `category`, `relevance`, and `reg_domain` fields as appropriate.
+6. Calculate category-level counts and relevance distributions using the methodology documented in the technical report.
 
-The included Python scripts perform data integration and preparation; the reported statistical summaries and visualizations are documented in the technical report.
+**Note:** Running `prepare_dataset.py` again overwrites the coded CSV. Preserve a copy of any completed annotations before rerunning it.
+
+The included Python scripts automate data integration and dataset preparation. Manual annotation, descriptive statistical analysis, and visualization results are documented in the technical report.
 
 ## Limitations
 
-- The analysis represents one account and one collection session, not the broader YouTube user population.
+- The analysis represents one account and one collection period, not the broader YouTube user population.
 - Relevance labels reflect subjective assessments by one individual rather than observed clicks or independent annotators.
 - The first 400 unique recommendations are not a random sample. Collection order and the platform's changing recommendations may introduce selection effects.
+- Collection-order ranks represent the order in which videos were discovered by the collection script, rather than independently verified recommendation rankings.
+- Browser-based data extraction depends on the platform's rendered page structure and may omit or incorrectly parse some content.
 - Small category sample sizes limit comparisons.
 - The external audit cannot establish which signals the platform used, how they were weighted, or whether sensitive characteristics were inferred.
 - No recommendation model was trained, benchmarked, or modified as part of this project.
@@ -123,9 +133,8 @@ JavaScript · DOM-Based Data Extraction · CSV Data Pipelines · Python · Panda
 
 | File | Purpose |
 |---|---|
-| [Technical report](./YouTube_Data_Profiling_Analysis_Report.pdf) | Methodology, analysis, visualizations and interpretation |
-| [JavaScript collector](./YouTube_Video_Title_Scraper.js) | Collection and local CSV export of rendered recommendations |
-| [Python data integration](./combine_recommendations.py) | Batch consolidation, deduplication and dataset construction |
-| [Python annotation preparation](./prepare_dataset.py) | Creation of categorical labeling fields |
-| [Relevance visualization](./youtube_recommendation_relevance.webp) | Aggregate comparison of recommendation relevance |
-
+| [Technical Report (PDF)](./YouTube_Data_Profiling_Analysis_Report.pdf) | Methodology, statistical analysis, visualizations, and interpretation |
+| [Video Data Collection Script](./YouTube_Video_Title_Scraper.js) | Browser-based data extraction and local CSV export |
+| [Data Integration & Deduplication Script](./youtube_analysis.py) | Batch consolidation, data validation, deduplication, and dataset construction |
+| [Dataset Annotation Preparation Script](./prepare_dataset.py) | Creation of fields for manual categorical annotation |
+| [Relevance Visualization](./youtube_recommendation_relevance.png) | Normalized comparison of recommendation relevance across content categories |
