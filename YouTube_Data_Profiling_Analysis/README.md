@@ -2,7 +2,8 @@
 
 **Python | JavaScript | Recommendation Systems | Data Profiling | Behavioral Analytics | Responsible AI**
 
-[Read Technical Report (PDF)](./YouTube_Data_Profiling_Analysis_Report.pdf) | [Data Collection Script](./YouTube_Video_Title_Scraper.js) | [Data Processing Script](./combine_recommendations.py)
+[Read Technical Report (PDF)](./YouTube_Data_Profiling_Analysis_Report.pdf)  
+[Data Collection Script](./YouTube_Video_Title_Scraper.js) | [Data Processing Script](./combine_recommendations.py)  
 
 ## Project Overview
 
@@ -127,6 +128,3 @@ JavaScript · DOM-Based Data Extraction · CSV Data Pipelines · Python · Panda
 | [Python annotation preparation](./prepare_dataset.py) | Creation of categorical labeling fields |
 | [Relevance visualization](./youtube_recommendation_relevance.webp) | Aggregate comparison of recommendation relevance |
 
----
-
-Individual graduate project | AI, Ethics, and Society | Georgia Institute of Technology
