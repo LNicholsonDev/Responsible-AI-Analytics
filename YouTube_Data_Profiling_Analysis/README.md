@@ -2,8 +2,9 @@
 
 **Python | JavaScript | Recommendation Systems | Data Profiling | Behavioral Analytics | Responsible AI**
 
-[Read Technical Report (PDF)](./YouTube_Data_Profiling_Analysis_Report.pdf)  
-[Data Collection Script](./YouTube_Video_Title_Scraper.js) | [Data Processing Script](./combine_recommendations.py)  
+[Read Technical Report (PDF)](./YouTube_Data_Profiling_Analysis_Report.pdf)    
+[Data Collection Script](./YouTube_Video_Title_Scraper.js)  
+[Data Processing Script](./combine_recommendations.py)    
 
 ## Project Overview
 
